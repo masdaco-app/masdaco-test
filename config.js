@@ -1,0 +1,1 @@
+window.TRIAL_CONFIG = {"version":"1","serverUrl":"https://script.google.com/macros/s/AKfycbyunq7YTbogMU9cVHB-pANbnYocYQwRdFGBfVS4g5zdipd70yWXTxxIR7jeKc8_GNqMLQ/exec","clientId":"510773188255-cfkh8n24rob8kp6kutsb42vihq1oklg3.apps.googleusercontent.com"};
